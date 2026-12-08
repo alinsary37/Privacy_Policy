@@ -42,7 +42,6 @@ The app uses the following third-party services. They may collect information us
 * Liftoff Monetize, formerly Vungle (ads, through AdMob mediation): https://liftoff.io/privacy-policy/
 * Sentry (error reports): https://sentry.io/privacy/
 * Supabase (app settings): https://supabase.com/privacy
-* Roboflow (only when you use the camera to count domino tiles: the photo is sent to Roboflow to detect the tiles): https://roboflow.com/privacy
 
 Where the law requires it (for example in the EEA, the UK and Switzerland), the app asks for your consent before personalized ads are shown. You can change your choice at any time from the privacy settings in the app menu.  
 
